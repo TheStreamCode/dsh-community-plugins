@@ -2527,7 +2527,7 @@
     "descriptionEn": "Manage a local crew of custom expert agents and teams: each expert has a role, instructions, portrait, optional private memory and pinned model, supports persistent direct chats, and can form slash-command teams whose leader coordinates members through native Agent Teams and subagents; includes opt-in scheduled routines.",
     "repo": "https://github.com/TheStreamCode/dsh-pod",
     "npm": "@thestreamcode/dsh-pod",
-    "version": "1.4.3",
+    "version": "1.5.0",
     "category": "agent",
     "subcategory": "preset"
   },
