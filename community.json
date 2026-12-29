@@ -2039,7 +2039,7 @@
   },
   {
     "id": "dsh-memory",
-    "name": "跨会话记忆",
+    "name": "跨会话精选笔记",
     "nameEn": "Memory",
     "author": "TheStreamCode",
     "description": "跨会话保存精选长期记忆：提供 memory 工具、自动注入全局与当前工作区笔记的精简动态上下文，以及侧边栏 Memory 页用于筛选、编辑、删除和新增；笔记保存在本地，达到上限时覆盖最久未更新的条目。",
